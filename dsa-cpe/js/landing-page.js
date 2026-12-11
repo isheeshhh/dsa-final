@@ -6,16 +6,16 @@
   };
   var links = [
     ['MENU', 'index.html#menu', '<path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22v-8h6v8"/>', 1],
-    ['ABOUT US', 'index.htmll#team', '<circle cx="12" cy="12" r="10"/><path d="M12 11v5M12 8h.01"/>', 0],
-    ['CASE STUDY INFORMATION', 'index.htmll#case', '<path d="M2 4h7a3 3 0 013 3v14a2 2 0 00-2-2H2zM22 4h-7a3 3 0 00-3 3v14a2 2 0 012-2h8z"/>', 0]
+    ['ABOUT US', 'index.html#team', '<circle cx="12" cy="12" r="10"/><path d="M12 11v5M12 8h.01"/>', 0],
+    ['CASE STUDY INFORMATION', 'index.html#case', '<path d="M2 4h7a3 3 0 013 3v14a2 2 0 00-2-2H2zM22 4h-7a3 3 0 00-3 3v14a2 2 0 012-2h8z"/>', 0]
   ].map(function (l) {
     return '<a class="d-link' + (l[3] ? ' on' : '') + '" href="' + l[1] + '">' + ico(l[2]) + '<span>' + l[0] + '</span></a>';
   }).join('');
 
   b.insertAdjacentHTML('afterbegin',
     '<header class="topbar"><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>' +
-    '<a class="brand" href="landing-page.html"><img src="' + base + 'images/logo.png" alt=""><span>DSA-CPE</span></a>' +
-    '<nav class="top-links"><a href="landing-page.html#case">Case Study Information</a><a href="landing-page.html#team">About us</a><a class="home-btn" href="landing-page.html">HOME</a></nav></header>' +
+    '<a class="brand" href="index.html"><img src="' + base + 'images/logo.png" alt=""><span>DSA-CPE</span></a>' +
+    '<nav class="top-links"><a href="index.html#case">Case Study Information</a><a href="index.html#team">About us</a><a class="home-btn" href="index.html">HOME</a></nav></header>' +
     '<div class="scrim" id="scrim"></div>' +
     '<aside class="drawer" id="drawer" aria-label="Menu"><button class="d-close" id="dclose" aria-label="Close menu">×</button>' +
     '<img class="d-logo" src="' + base + 'images/logo.png" alt="DSA-CPE"><div class="d-rule"></div><nav class="d-links">' + links + '</nav>' +

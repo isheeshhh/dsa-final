@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Binary Tree - DSA-CPE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="../css/landing-page.css">
+  <link rel="stylesheet" href="../css/structures.css">
+</head>
+
+<body data-base="../" data-mode="binary-tree">
+  <main class="wrap module-page">
+    <div class="module-bar">
+      <a class="back-btn" href="index.html">← BACK</a>
+      <div>
+        <h1 class="module-title">Binary <em>Tree</em></h1>
+        <p class="module-sub">Build an expression tree and explore its three depth-first traversals.</p>
+      </div>
+    </div>
+    <section class="workbench">
+      <div class="visual-column">
+        <section class="visual-panel">
+          <div class="visual-heading"><span class="live"><i></i> TREE VIEW</span><span id="tree-count">No tree
+              built</span></div>
+          <div class="tree-viewport" id="tree-view" aria-live="polite">
+            <p class="empty-state">Your tree will appear here.</p>
+          </div>
+        </section>
+        <section class="traversal-panel" aria-live="polite">
+          <h2>Traversals</h2>
+          <dl class="traversal-list">
+            <div>
+              <dt>In-order <span>Left · Node · Right</span></dt>
+              <dd id="in-order">—</dd>
+            </div>
+            <div>
+              <dt>Pre-order <span>Node · Left · Right</span></dt>
+              <dd id="pre-order">—</dd>
+            </div>
+            <div>
+              <dt>Post-order <span>Left · Right · Node</span></dt>
+              <dd id="post-order">—</dd>
+            </div>
+          </dl>
+        </section>
+      </div>
+      <aside class="control-panel">
+        <div class="panel-head"><span>BUILD AN EXPRESSION TREE</span><span class="step">Infix expression</span></div>
+        <form id="binary-tree-form" novalidate>
+          <label class="lbl" for="tree-expression">Algebraic expression</label>
+          <input class="field" id="tree-expression" type="text" spellcheck="false" required
+            placeholder="A*(B^C+D/(E^F+G/H))-I">
+          <p class="hint">Supports operands (letters/numbers), operators (+, -, *, /, ^), and parentheses ( ). Up to 31 nodes keeps the visual readable.</p>
+          <div class="btn-row">
+            <button class="btn" type="submit">Build tree</button>
+            <button class="btn ghost" id="tree-clear" type="button">Clear</button>
+          </div>
+        </form>
+        <div class="status-message" id="tree-message" role="status" aria-live="polite"></div>
+      </aside>
+    </section>
+  </main>
+  <script src="../js/landing-page.js"></script>
+  <script src="../js/structures.js"></script>
+</body>
+
+</html>

@@ -5,9 +5,9 @@
     return '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + p + '</svg>';
   };
   var links = [
-    ['MENU', 'landing-page.html#menu', '<path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22v-8h6v8"/>', 1],
-    ['ABOUT US', 'landing-page.html#team', '<circle cx="12" cy="12" r="10"/><path d="M12 11v5M12 8h.01"/>', 0],
-    ['CASE STUDY INFORMATION', 'landing-page.html#case', '<path d="M2 4h7a3 3 0 013 3v14a2 2 0 00-2-2H2zM22 4h-7a3 3 0 00-3 3v14a2 2 0 012-2h8z"/>', 0]
+    ['MENU', 'index.html#menu', '<path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22v-8h6v8"/>', 1],
+    ['ABOUT US', 'index.htmll#team', '<circle cx="12" cy="12" r="10"/><path d="M12 11v5M12 8h.01"/>', 0],
+    ['CASE STUDY INFORMATION', 'index.htmll#case', '<path d="M2 4h7a3 3 0 013 3v14a2 2 0 00-2-2H2zM22 4h-7a3 3 0 00-3 3v14a2 2 0 012-2h8z"/>', 0]
   ].map(function (l) {
     return '<a class="d-link' + (l[3] ? ' on' : '') + '" href="' + l[1] + '">' + ico(l[2]) + '<span>' + l[0] + '</span></a>';
   }).join('');

@@ -16,6 +16,6 @@ js/structures.js         tree builders, traversals, and Hanoi game logic
 images/                  logo, module illustrations, team/ photos
 ```
 
-Open `html/landing-page.html` to start. Module cards are plain links. The tree and Hanoi interactions are implemented in `js/structures.js`.
+Open `html/index.html` to start. Module cards are plain links. The tree and Hanoi interactions are implemented in `js/structures.js`.
 
 Search the project for `PLACEHOLDER` to find the spots that still need a photo or description.

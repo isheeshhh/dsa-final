@@ -1,7 +1,7 @@
 # DSA-CPE (frontend)
 
 ```
-html/landing-page.html   landing page: hero, module cards, case study info, team
+html/index.html          landing page: hero, module cards, case study info, team
 html/stack.html          Stack (Parking Garage) page
 html/queue.html          Queue (Parking Garage) page
 html/binary-tree.html    Binary tree builder and traversal visualizer
